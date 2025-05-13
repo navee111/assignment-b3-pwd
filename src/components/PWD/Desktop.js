@@ -5,7 +5,8 @@ import { Chat } from './Messages/Chat.js'
 import { CustomApp } from './CustomApp/index.js'
 
 /**
- *
+ * Represents the main desktop environment of the application.
+ * Manages windows, dock, and background customization.
  */
 export class Desktop {
   /**
@@ -24,7 +25,8 @@ export class Desktop {
   }
 
   /**
-   *
+   * Initializes the desktop environment by creating the main container,
+   * setting up the initial background, and adding the dock.
    */
   init () {
     // Set up desktop container
@@ -46,8 +48,9 @@ export class Desktop {
   }
 
   /**
+   * Sets the background image of the desktop.
    *
-   * @param imagePath
+   * @param {string} imagePath - The path to the background image file.
    */
   setBackgroundImage (imagePath) {
     this.element.style.backgroundImage = `url(${imagePath})`
@@ -56,7 +59,7 @@ export class Desktop {
   }
 
   /**
-   *
+   * Adds a background changer button to the desktop that allows cycling through available backgrounds.
    */
   addBackgroundChanger () {
     // Create a background changer button (as a custom feature)
@@ -77,8 +80,10 @@ export class Desktop {
   }
 
   /**
+   * Creates a new window with the specified application type.
    *
-   * @param appType
+   * @param {string} appType - The type of application to create ('memory', 'messages', or 'custom').
+   * @returns {Window} The newly created window instance.
    */
   createWindow (appType) {
     // Create a new window with the appropriate app.
@@ -107,8 +112,9 @@ export class Desktop {
   }
 
   /**
+   * Brings the specified window to the front by adjusting its z-index.
    *
-   * @param window
+   * @param {Window} window - The window instance to focus.
    */
   focusWindow (window) {
     // Move the window to front
@@ -116,8 +122,9 @@ export class Desktop {
   }
 
   /**
+   * Removes a window from the desktop and cleans up its resources.
    *
-   * @param window
+   * @param {Window} window - The window instance to close.
    */
   closeWindow (window) {
     // Remove window from desktop
