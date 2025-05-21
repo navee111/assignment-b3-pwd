@@ -1,5 +1,5 @@
 import { Dock } from './Dock.js'
-import { Window } from './PWD/Window.js'
+import { Window } from './Window.js'
 import { MemoryGame } from './MemoryGames/MemoryGames.js'
 import { Chat } from './Messages/Chat.js'
 import { CustomApp } from './CustomApp/index.js'
