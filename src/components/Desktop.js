@@ -86,6 +86,7 @@ export class Desktop {
    * @returns {Window} The newly created window instance.
    */
   createWindow (appType) {
+    console.log('Creating window for:', appType)
     // Create a new window with the appropriate app.
     const window = new Window(this)
 

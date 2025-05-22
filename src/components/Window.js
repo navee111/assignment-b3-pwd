@@ -1,5 +1,3 @@
-import { Desktop } from './Desktop.js'
-
 /**
  * Represents a window in the desktop environment.
  * Handles window creation, dragging, focusing, and content management.
