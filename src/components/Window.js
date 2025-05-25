@@ -4,6 +4,11 @@
  */
 export class Window {
   /**
+   * @typedef {object} Desktop
+   * @property {HTMLElement} element - The main desktop container element.
+   * @property {Array} window - Array of Window instances currently open on the desktop.
+   */
+  /**
    * Creates a new window instance and initializes its properties.
    *
    * @param {Desktop} desktop - The desktop instance to which this window belongs.
